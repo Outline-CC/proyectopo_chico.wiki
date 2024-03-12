@@ -48,5 +48,11 @@ project_root/
 ├─ .sbproj
 ```
 
-* Materiales que se usaran en más de un asset/componente deberán de ser puestos en la carpeta “materiales” para ahorrar recursos, 
-* > El jam nos permite utilizar todo asset creado por la organización “facepunch”, esto nos ayudara a minimizar peso del proyecto, y es el principal propósito de asset.party. 
+* Materiales que se usaran en más de un asset/componente deberán de ser puestos en la carpeta “materiales” para ahorrar recursos
+    * Ejemplo
+        * Material usado en un modelo específico:
+            * El material deberá de ser puesto en una carpeta de materiales junto al modelo (.vmdl)
+        * Material usado en diversos assets.
+            * El material deberá de ser puesto en la carpeta principal de materiales.
+    * Lo mismo aplica a imágenes, modelos (.fbx) etc.
+* El jam nos permite utilizar todo asset creado por la organización “facepunch”, esto nos ayudara a minimizar peso del proyecto, y es el principal propósito de asset.party. 
