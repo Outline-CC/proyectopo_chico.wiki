@@ -5,11 +5,15 @@ project_root/
 │  │  ├─ *.razor
 │  │  ├─ *.scss
 │  ├─ ui/
-│  │  ├─ etc....
 │  │  ├─ menu.razor
 │  │  ├─ menu.scss
-│  ├─ etc.cs
+│  │  ├─ etc....
 │  ├─ player.cs
+│  ├─ etc.cs
+├─ maps/
+│  ├─ prefabs/
+│  │  ├─ lamp.vmap
+│  ├─ mymap.vmap
 ├─ materials/
 │  ├─ ice/
 │  │  ├─ assets/
