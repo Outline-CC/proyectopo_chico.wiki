@@ -1,3 +1,4 @@
+```
 project_root/
 ├─ code/
 │  ├─ chat/
@@ -41,3 +42,4 @@ project_root/
 ├─ sounds/
 ├─ ...
 ├─ .sbproj
+```
